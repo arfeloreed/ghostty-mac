@@ -78,3 +78,11 @@ copy-on-select = clipboard
 # when that fails (ssh-env). Features left out keep their defaults, so
 # cursor, title and path stay on.
 shell-integration-features = ssh-env,ssh-terminfo
+
+# The left Option key acts as Alt, so Neovim's Option keys (harpoon's
+# Option+e and Option+1 to 4, Copilot's Option+l) reach it. Unset, Ghostty
+# treats Option as Alt only on the U.S. Standard and U.S. International
+# layouts; this Mac uses ABC, where Option+e is an accent key and nothing
+# reaches the terminal. The right Option still types special characters
+# such as é and ñ.
+macos-option-as-alt = left

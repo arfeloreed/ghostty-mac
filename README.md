@@ -1,6 +1,6 @@
 # Gabay sa Aking Ghostty Setup
 
-Huling inayos: 2026-11-16. Ghostty 1.4.0 (naka-install gamit ang Homebrew), sa MacBook.
+Huling inayos: 2026-12-12. Ghostty 1.4.0 (naka-install gamit ang Homebrew), sa MacBook.
 
 Ito ang paliwanag kung ano ang laman ng Ghostty config ko, saan makikita ang bawat file, at paano ito baguhin nang ligtas.
 
@@ -50,6 +50,7 @@ nvim ~/.config/ghostty/config.ghostty
 | Ibalik ang mga window (`window-save-state`) | `always` | Sa pagbukas ulit ng Ghostty, babalik ang mga window, tab at hati, pati ang folder kung nasaan ka. Hindi babalik ang mga program na tumatakbo noon (halimbawa Neovim); bagong shell ang bubukas. |
 | Kopya pag nag-highlight (`copy-on-select`) | `clipboard` | Pag nag-highlight ka ng text gamit ang mouse, nasa clipboard na agad, hindi na kailangan ng `Command+C`. Paalala: napapalitan nito ang dating laman ng clipboard tuwing may hina-highlight ka. |
 | Para sa SSH (`shell-integration-features`) | `ssh-env,ssh-terminfo` | Pag nag-`ssh` ka sa isang server, inaayos nito ang kulay at mga key doon. Sa unang pagkonekta sa bawat server, naglalagay ang Ghostty ng maliit na file sa server na naglalarawan sa terminal (terminfo). Kapag hindi ito kaya ng server, ginagamit ang karaniwang `xterm-256color`. Nananatiling naka-on ang ibang sariling feature ng Ghostty sa shell. |
+| Option bilang Alt (`macos-option-as-alt`) | `left` | Ang **kaliwang** Option ay kumikilos bilang Alt, kaya umaabot sa Neovim ang mga shortcut na may Option (halimbawa `Option+e` at `Option+1` ng harpoon, `Option+l` ng Copilot). Ang **kanang** Option ay gumagawa pa rin ng espesyal na letra (é, ñ). Kung hindi ito nakalagay, Alt lang ang Option sa keyboard layout na U.S.; ABC ang layout ng Mac na ito, kaya walang naaabot na `Option+e` sa terminal noon. |
 
 ---
 
